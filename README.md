@@ -30,8 +30,8 @@
 | 4 | **Chinsu** | _Chờ cập nhật link repo_ | `seo-production` | Phong | Uyên | 🟡 Chờ up repo | — |
 | 5 | **Dinh Dưỡng Mẹ & Bé (AVN)** | [nguyenngoctoan3107-star/seo-avn](https://github.com/nguyenngoctoan3107-star/seo-avn) | `seo-production` | Quốc Tuấn | Toàn | 🟢 Đang chạy | 2026-12-18 |
 | 6 | **Indochina Light** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Nghị | 🟡 Chờ up repo | — |
-| 7 | **Phế Liệu Sơn Báu** | _Chờ cập nhật link repo_ | `seo-production` | Trình / Tâm | Trình | 🟡 Chờ up repo | — |
-| 8 | **Chan Long** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn / Trình | Trình | 🟡 Chờ up repo | — |
+| 7 | **Phế Liệu Sơn Báu** | [vantrinh103/seo-phelieusonbau](https://github.com/vantrinh103/seo-phelieusonbau) | `seo-production` | Trình / Tâm | Trình | 🟢 Đang chạy | 2026-12-18 |
+| 8 | **Chan Long** | [vantrinh103/seo-chanlong](https://github.com/vantrinh103/seo-chanlong) | `seo-production` | Quốc Tuấn / Trình | Trình | 🟢 Đang chạy | 2026-12-18 |
 
 ### Quy ước trạng thái
 - `🟢 Đang chạy` — Đã có repo Private trên GitHub và đang đồng bộ đều.
