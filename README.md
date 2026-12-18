@@ -28,7 +28,7 @@
 | 2 | **An Cường** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn | Nghị | 🟡 Chờ up repo | — |
 | 3 | **Apohair** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Tâm, Cẩm Tú | 🟡 Chờ up repo | — |
 | 4 | **Chinsu** | _Chờ cập nhật link repo_ | `seo-production` | Phong | Uyên | 🟡 Chờ up repo | — |
-| 5 | **Dinh Dưỡng Mẹ & Bé (AVN)** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn | Toàn | 🟡 Chờ up repo | — |
+| 5 | **Dinh Dưỡng Mẹ & Bé (AVN)** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn | Toàn | 🟢 Đang chạy | — |
 | 6 | **Indochina Light** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Nghị | 🟡 Chờ up repo | — |
 | 7 | **Phế Liệu Sơn Báu** | _Chờ cập nhật link repo_ | `seo-production` | Trình / Tâm | Trình | 🟡 Chờ up repo | — |
 | 8 | **Chan Long** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn / Trình | Trình | 🟡 Chờ up repo | — |
