@@ -24,7 +24,7 @@
 
 | STT | Dự án | Repo GitHub (Private) | Master Template | Lead | PIC Triển khai | Trạng thái | Cập nhật |
 |---:|---|---|---|---|---|---|---|
-| 1 | **CareerViet** | [GTV-SEO-Agency/seo-careerviet](https://github.com/GTV-SEO-Agency/seo-careerviet) | `seo-production` | Huy | Huy, Khánh Duy | 🟢 Đang chạy | 2026-12-18 |
+| 1 | **CareerViet** | [GTV-SEO-Agency/seo-careerviet](https://github.com/huyphan-gtvseo/seo-careerviet) | `seo-production` | Huy | Huy, Khánh Duy | 🟢 Đang chạy | 2026-12-18 |
 | 2 | **An Cường** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn | Nghị | 🟡 Chờ up repo | — |
 | 3 | **Apohair** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Tâm, Cẩm Tú | 🟡 Chờ up repo | — |
 | 4 | **Chinsu** | _Chờ cập nhật link repo_ | `seo-production` | Phong | Uyên | 🟡 Chờ up repo | — |
