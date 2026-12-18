@@ -1,0 +1,18 @@
+# macOS / OS files
+.DS_Store
+Thumbs.db
+
+# Secrets & credentials (NEVER commit to this public hub)
+.env
+.env.*
+*credential*.json
+*service-account*.json
+*.pem
+*.key
+*.p12
+
+# Editor / local temp
+.vscode/
+.idea/
+*.log
+*.tmp

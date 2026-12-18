@@ -1,0 +1,53 @@
+name: Đăng ký / Cập nhật Repo Dự án
+description: Dùng mẫu này để đăng ký repo SEO Production mới hoặc cập nhật thông tin dự án vào bảng tổng hợp.
+title: "[Dự án] "
+labels: ["project-registry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **Lưu ý:** Repo Hub ở chế độ **Public**. Chỉ điền link repo (Private) và thông tin tổng quan — **KHÔNG** đính kèm file dữ liệu khách hàng hay thông tin bảo mật.
+  - type: input
+    id: project_name
+    attributes:
+      label: Tên dự án
+      placeholder: "Ví dụ: An Cường"
+    validations:
+      required: true
+  - type: input
+    id: repo_url
+    attributes:
+      label: Link repo GitHub (phải là Private)
+      placeholder: "https://github.com/.../seo-ancuong"
+    validations:
+      required: true
+  - type: input
+    id: lead
+    attributes:
+      label: Lead dự án
+      placeholder: "Ví dụ: Quốc Tuấn"
+    validations:
+      required: true
+  - type: input
+    id: pic
+    attributes:
+      label: PIC Triển khai
+      placeholder: "Ví dụ: Nghị"
+    validations:
+      required: true
+  - type: dropdown
+    id: status
+    attributes:
+      label: Trạng thái hiện tại
+      options:
+        - "🟢 Đang chạy"
+        - "🟡 Chờ up repo"
+        - "🔵 Duy trì"
+        - "⚪ Đã đóng / Archive"
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Ghi chú thêm (tuỳ chọn, không ghi thông tin mật)
+      placeholder: "Ví dụ: Đã sync theo bản seo-production mới nhất"
