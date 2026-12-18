@@ -25,11 +25,11 @@
 | STT | Dự án | Repo GitHub (Private) | Master Template | Lead | PIC Triển khai | Trạng thái | Cập nhật |
 |---:|---|---|---|---|---|---|---|
 | 1 | **CareerViet** | [GTV-SEO-Agency/seo-careerviet](https://github.com/huyphan-gtvseo/seo-careerviet) | `seo-production` | Huy | Huy, Khánh Duy | 🟢 Đang chạy | 2026-12-18 |
-| 2 | **An Cường** | _Chờ cập nhật link repo_ | `seo-production` | Quốc Tuấn | Nghị | 🟡 Chờ up repo | — |
+| 2 | **An Cường** | [nghipham-paul/seo-ancuong](https://github.com/nghipham-paul/seo-ancuong) | `seo-production` | Quốc Tuấn | Nghị | 🟢 Đang chạy | 2026-12-18 |
 | 3 | **Apohair** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Tâm, Cẩm Tú | 🟡 Chờ up repo | — |
 | 4 | **Chinsu** | _[thaouyen11/seo-chin-su](https://github.com/thaouyen11/seo-chin-su)_ | `seo-production` | Phong | Uyên | 🟢 Đang chạy | — |
 | 5 | **Dinh Dưỡng Mẹ & Bé (AVN)** | [nguyenngoctoan3107-star/seo-avn](https://github.com/nguyenngoctoan3107-star/seo-avn) | `seo-production` | Quốc Tuấn | Toàn | 🟢 Đang chạy | 2026-12-18 |
-| 6 | **Indochina Light** | _Chờ cập nhật link repo_ | `seo-production` | Tâm | Nghị | 🟡 Chờ up repo | — |
+| 6 | **Indochina Light** | [nghipham-paul/seo-indochinalight](https://github.com/nghipham-paul/seo-indochinalight) | `seo-production` | Tâm | Nghị | 🟢 Đang chạy | 2026-12-18 |
 | 7 | **Phế Liệu Sơn Báu** | [vantrinh103/seo-phelieusonbau](https://github.com/vantrinh103/seo-phelieusonbau) | `seo-production` | Trình / Tâm | Trình | 🟢 Đang chạy | 2026-12-18 |
 | 8 | **Chan Long** | [vantrinh103/seo-chanlong](https://github.com/vantrinh103/seo-chanlong) | `seo-production` | Quốc Tuấn / Trình | Trình | 🟢 Đang chạy | 2026-12-18 |
 
